@@ -1,5 +1,7 @@
 # Voice PE Dual-Boot: Muse ⇄ Home Assistant on one device
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 A design for running **both** firmwares on a single Home Assistant Voice
 Preview Edition and choosing between them from the device itself:
 
